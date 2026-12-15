@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/IdentityService/IdentityService.csproj" />
+    <Project Path="src/OrchestratorAPI/OrchestratorAPI.csproj" />
+    <Project Path="src/PaymentService/PaymentService.csproj" />
+    <Project Path="src/WalletService/WalletService.csproj" />
+    <Project Path="src/Worker/Worker.csproj" />
+  </Folder>
+</Solution>
